@@ -1,0 +1,58 @@
+.header {
+  margin: 0;
+  margin-right: 70px;
+  margin-left: 70px;
+  color: rgb(180, 201, 247);
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  margin-top: auto;
+  height: 70px;
+  padding: 4px;
+  top: 0;
+  size: 1fr;
+  justify-content: space-between;
+}
+
+.Welcome {
+  color: #090c2b;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 80px;
+  width: 500px;
+  font-weight: bold;
+  text-align: left;
+  display: inline-block;
+  margin-left: 200px;
+  line-height: 1.5;
+}
+
+.headimg {
+  width: 300px;
+  height: 300px;
+  display: inline-block;
+  margin-top: 130px;
+  margin-left: 200px;
+}
+
+.role {
+  color: #4F7BDB;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  margin-left: 200px;
+  margin-right: 200px;
+  justify-content: space-between;
+}
+
+.square {
+  width: 1500px;
+  height: 700px;
+  align-items: center;
+  margin-left: 70px;
+  margin-right: 70px;
+  margin-bottom: 100px;
+  background-color: rgb(180, 201, 247);
+  display: inline-block;
+  margin-top: auto;
+}
